@@ -210,7 +210,7 @@ public class Program implements ActionListener {
 	//Check for data/program updates
 		updater = new Updater();
 		localData = updater.getLocalData();
-		if (!isDevBuild()) {
+		if (!isDevBuild() && !CliOptions.get().isDebug()) {
 			update();
 		}
 	//Load profile data
